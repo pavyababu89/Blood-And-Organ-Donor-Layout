@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+.logo img{
+    width:50px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #b90505;
+    padding: 15px 40px;
+    color: white;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+/* header input {
+    padding: 6px 12px;
+    border-radius: 6px;
+} */
+ .right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-input {
+    width: 280px;             /* make search bar longer */
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.profile-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+.bg1 { 
+    background: linear-gradient(#28445a, #1c3448), url('https://i.imgur.com/rs7h2Mf.png');
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+
+.bg2 { 
+    background: linear-gradient(#0e4a1f, #063315), url('https://i.imgur.com/rs7h2Mf.png'); 
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+
+.bg3 { 
+    background: linear-gradient(#4a0d0d, #2e0404), url('https://i.imgur.com/rs7h2Mf.png'); 
+    background-size: cover;
+    background-blend-mode: multiply;
+}
+
+/* SECTION STYLE */
+.section {
+    padding: 50px 60px;
+    color: white;
+    width:100%;
+}
+
+/* HEADING UNDERLINE FULL WIDTH */
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+.section h2::after {
+    content: "";
+    display: block;
+    width: 100%;
+    max-width: 100%; /* width of card */
+    height: 2px;
+    background: rgba(255,255,255,0.4);
+    margin-top: 6px;
+}
+ .card {
+    background: rgba(255, 255, 255, 0.1); 
+    backdrop-filter: blur(8px); 
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    border-radius: 12px;
+    border: 4px solid rgba(255,255,255,0.3);
+    margin-right: 50px; 
+    min-height: 250px; 
+
+}
+
+.card ul {
+    line-height: 40px;
+    font-size: 17px;
+    list-style: none;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    text-decoration: none; /* Removes underline for link button */
+}
+.btn .icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;   /* keeps correct shape */
+    border-radius: 4px;    /* optional - removes sharp edges */
+}
+/* Button colors */
+.red {
+    background-color: #e63946;
+}
+
+.orange {
+    background-color: #e76f51;
+}
+.btn-link {
+    text-decoration: none;   /* removes underline */
+    color: white;            /* keeps text white */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #b90505;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box h4 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 6px;
+}
+.footer-bottom {
+    background: #b00000;
+    color: #fff;
+    padding: 12px 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    font-size: 14px;
+}
+
+.social-icons i {
+    margin-left: 18px;
+    font-size: 18px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <header>
+    <div class="logo">
+    <img src="heart.webp" alt="Logo">
+</div>
+    <nav>
+        <a href="HomePage.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="LookingForBlood.html">Looking For Blood</a>
+        <a href="OrganDonation.html">Organ Donation</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+    <!-- <input type="text" placeholder="Search"> -->
+     <div class="right-section">
+        <input type="text" placeholder="Search" class="search-input">
+        <a href="UserLogin.html">
+        <i class="fa-solid fa-user profile-icon"></i></a>
+    </div>
+</header>
+
+    <!-- SECTION 1 -->
+<section class="section bg1">
+    <h2>Why Donate Blood</h2>
+
+    <div class="card">
+        <ul>
+            <li># The Most Precious Gift That One Can Give To Another Person Is The Gift Of Life i.e Blood. It Is The Essence Of Life.</li>
+            <li># If Your Blood Saves Them One Life Which In Turn Is Separated Into Its Components (Red Blood Cells, Plasma Etc).</li>
+            <li># Blood Is Needed Regularly For Patients With Diseases Such As Thalassemia And Hemophilia, And Also For The Treatment Of<br> Injuries After An Accident, Major Surgeries, Anemia, Etc.</li>
+            <li># It Improves Your Health.</li>
+        </ul>
+    </div>
+    <div class="buttons">
+        <button class="btn red">
+        <img src="Blooddrop.png!f305cw" alt="Donate" class="icon">
+        Donate Now
+    </button>
+
+    <a href="DonorLogin.html" class="btn orange btn-link">
+    <img src="icon.jfif" alt="Register" class="icon">
+    Register Now</a>
+    </section>
+
+<!-- SECTION 2 -->
+<section class="section bg2">
+    <h2>Benefits Of Donating Blood</h2>
+
+    <div class="card">
+        <ul>
+            <li><strong>Less Likely To Suffer Diseases</strong></li>
+            <li># Did you Know That People Who Donate Blood Are 88% Less Likely To Suffer A Heart Attack And 33% Less Likely To Acquire Any<br> Type Of Cardiovascular Disease.</li>
+            <li># When You Donate Blood, It Removes 225 to 250 Milligrams of Iron From Your Body, Hence Reducing The Risk Of Heart<br> Disease.</li>
+            <li># Blood Center Performs Numerous Tests On The Donated Blood. Therefore Regular Blood Donation Helps In Shielding You From<br> Blood Disorders.</li>
+        </ul>
+    </div>
+    <div class="buttons">
+        <button class="btn red">
+        <img src="Blooddrop.png!f305cw" alt="Donate" class="icon">
+        Donate Now
+        </button>
+
+        <button class="btn orange">
+        <img src="icon.jfif" alt="Register" class="icon">
+        Register Now
+        </button>
+</section>
+
+<!-- SECTION 3 -->
+<section class="section bg3">
+    <h2>Before You Donate</h2>
+
+    <div class="card">
+        <ul>
+            <li># Donating Blood Is A Safe, Simple, And Rewarding Experience That Usually Takes 30 Minutes.</li>
+            <li># To Donate Blood, Find a Blood Bank Near You Using E-RaktKosh Nearby Blood Bank Search.</li>
+            <li># Requirement Before Blood Donation Is That Your Weight Should Be Atleast 45 Kg, Be At Least 18 Years Old And Be Healthy In<br> General.</li>
+            <li># If You Have Any Particular Health Concerns Then Inform The Blood Bank At The Time Of Blood Donation.</li>
+        </ul>
+    </div>
+    <div class="buttons">
+        <button class="btn red">
+        <img src="Blooddrop.png!f305cw" alt="Donate" class="icon">
+        Donate Now
+         </button>
+
+        <button class="btn orange">
+        <img src="icon.jfif" alt="Register" class="icon">
+        Register Now
+        </button>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Organ Donation</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Services</h4>
+        <p>Want To Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>About Blood Donation</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Other Links</h4>
+        <p>Blood Bank Login</p>
+        <p>Add your Blood Bank</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Contact Info</h4>
+        <p><img src="map.jpg" alt="map" width=30>8-2-686/Dr/9,Banjara Hills,Hyderabad,Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingorgans@gmail.com</p>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <span>© 2008-2025 Organs booking service. All Rights Reserved</span>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+</body>
+</html>

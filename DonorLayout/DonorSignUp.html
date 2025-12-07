@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor SignUp Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+.logo img{
+    width:50px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #b90505;
+    padding: 15px 40px;
+    color: white;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-input {
+    width: 280px;             /* make search bar longer */
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.profile-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+
+.container {
+    width: 85%;
+    margin: 25px auto;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.title {
+    background: #c00000;
+    color: #fff;
+    text-align: center;
+    padding: 12px;
+    margin: 0;
+    font-size: 20px;
+}
+
+.form-box {
+    padding: 35px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group.full-width {
+    grid-column: span 2;
+}
+
+.input-group label {
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-group input {
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 3px;
+}
+
+/* CAPTCHA */
+.captcha-box {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.captcha-text {
+    font-size: 24px;
+    letter-spacing: 3px;
+    color: #b30000;
+    margin-bottom: 10px;
+}
+
+.captcha-box input {
+    padding: 8px;
+    width: 180px;
+    margin-bottom: 12px;
+}
+
+.btn {
+    background: #c00000;
+    border: none;
+    padding: 8px 22px;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #b90505;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box h4 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 6px;
+}
+
+.footer-bottom {
+    background: #b00000;
+    color: #fff;
+    padding: 12px 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    font-size: 14px;
+}
+
+.social-icons i {
+    margin-left: 18px;
+    font-size: 18px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+<!-- Header -->
+    <header>
+    <div class="logo">
+    <img src="heart.webp" alt="Logo">
+    </div>
+    <nav>
+        <a href="HomePage.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="LookingForBlood.html">Looking For Blood</a>
+        <a href="OrganDonation.html">Organ Donation</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+    <!-- <input type="text" placeholder="Search"> -->
+     <div class="right-section">
+        <input type="text" placeholder="Search" class="search-input">
+       <a href="UserLogin.html">
+        <i class="fa-solid fa-user profile-icon"></i></a>
+    </div>
+</header>
+
+<!-- DONOR SIGNUP CARD -->
+<div class="container">
+    <h2 class="title">Donor Signup</h2>
+
+    <div class="form-box">
+
+        <form>
+            <div class="form-grid">
+
+                <div class="input-group">
+                    <label>Name*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Age*</label>
+                    <input type="number">
+                </div>
+
+                <div class="input-group">
+                    <label>Gender*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Father Name*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Mobile*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Email*</label>
+                    <input type="email">
+                </div>
+
+                <div class="input-group">
+                    <label>State*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>District*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Address*</label>
+                    <input type="text">
+                </div>
+
+                <div class="input-group">
+                    <label>Pin-Code*</label>
+                    <input type="text">
+                </div>
+
+            </div>
+
+            <div class="captcha-box">
+                <p class="captcha-text">AsWQr6g</p>
+                <input type="text" placeholder="captcha">
+                <button class="btn">Sign Up</button>
+            </div>
+
+        </form>
+        
+    </div>
+</div>
+
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Organ Donation</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Services</h4>
+        <p>Want To Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>About Blood Donation</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Other Links</h4>
+        <p>Blood Bank Login</p>
+        <p>Add your Blood Bank</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Contact Info</h4>
+        <p><img src="map.jpg" alt="map" width=30>8-2-686/Dr/9,Banjara Hills,Hyderabad,Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingorgans@gmail.com</p>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <span>© 2008-2025 Organs booking service. All Rights Reserved</span>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+</body>
+</html>

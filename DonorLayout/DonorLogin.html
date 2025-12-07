@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donor Login page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+.logo img{
+    width:50px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #b90505;
+    padding: 15px 40px;
+    color: white;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-input {
+    width: 280px;             /* make search bar longer */
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.profile-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+/* Login */
+ .login-card {
+    max-width: 1000px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 10px 18px rgba(0,0,0,0.5);
+    padding: 28px 36px;
+  }
+
+  /* Heading area */
+  .login-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f0f0f;
+    margin-bottom: 20px;
+    /* heading aligned left, divider below */
+  }
+  .login-divider {
+    height: 1px;
+    background: #dcd6d6;
+    margin-bottom: 28px;
+  }
+
+  /* content columns */
+  .login-content {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+  }
+
+  /* left: big grey box */
+  .login-left {
+    flex: 1 1 60%;
+  }
+  .login-left .login-box {
+    background: #e9e9e9;         /* light grey background */
+    padding: 28px;
+    border-radius: 6px;
+    border: 1px solid rgba(0,0,0,0.06);
+  }
+
+  .form-label {
+    font-weight: 700;
+    margin-bottom: 12px;
+    color:#222;
+  }
+
+  /* single-row form: input + button */
+  .form-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 6px;
+  }
+
+  .form-row .mobile-input {
+    flex: 0 0 320px;            /* fixed input width like screenshot */
+    padding: 12px 14px;
+    border-radius: 6px;
+    border: 1px solid #cfcfcf;
+    font-size: 15px;
+    background: #fff;
+  }
+
+  .form-row .generate-btn {
+    flex: 0 0 180px;
+    background: #b80f0f;        /* deep red */
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 2px 0 rgba(0,0,0,0.08);
+  }
+
+  /* Right column register box */
+  .login-right {
+    flex: 0 0 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .register-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color:#0f0f0f;
+  }
+
+  .register-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 24px;
+  }
+  .register-list li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    font-size: 16px;
+    color:#1a1a1a;
+  }
+  .register-list li i {
+    color: #2b8a2b; /* green tick */
+    font-size: 20px;
+    width: 22px;
+  }
+.register-btn {
+    background: #b80f0f;
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: start;
+}
+
+.register-btn a {
+    color: inherit;         /* keep the same white color */
+    text-decoration: none;  /* remove underline */
+    display: inline-block;
+}
+/* Prevent underline and color change in all states */
+.register-btn a:hover,
+.register-btn a:active,
+.register-btn a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+  /* smaller screens */
+    @media (max-width: 880px) {
+    .login-content { flex-direction: column; }
+    .login-right { flex: 1 1 auto; }
+    .form-row { flex-direction: column; align-items: stretch; }
+    .form-row .mobile-input { flex: 1 1 auto; width:100%; }
+    .form-row .generate-btn { width:100%; }
+    .register-btn { align-self: center; }
+  }
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #b90505;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box h4 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 6px;
+}
+.footer-bottom {
+    background: #b00000;
+    color: #fff;
+    padding: 12px 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    font-size: 14px;
+}
+
+.social-icons i {
+    margin-left: 18px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <div class="logo">
+    <img src="heart.webp" alt="Logo">
+</div>
+    <nav>
+        <a href="HomePage.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="LookingForBlood.html">Looking For Blood</a>
+        <a href="OrganDonation.html">Organ Donation</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+    <!-- <input type="text" placeholder="Search"> -->
+     <div class="right-section">
+        <input type="text" placeholder="Search" class="search-input">
+        <a href="UserLogin.html">
+        <i class="fa-solid fa-user profile-icon"></i></a>
+    </div>
+</header>
+
+<!-- Donor Login Section -->
+   <div class="login-card">
+
+  <!-- heading and thin divider (full width) -->
+  <div>
+    <h3 class="login-title">Donor Login</h3>
+    <div class="login-divider"></div>
+  </div>
+
+  <!-- main content: left grey box and right register column -->
+  <div class="login-content">
+
+    <!-- LEFT: grey login box -->
+    <div class="login-left">
+      <div class="login-box">
+        <div class="form-label">Enter Mobile No. :</div>
+
+        <div class="form-row">
+          <input class="mobile-input" type="text" placeholder="Enter Mobile No" />
+          <button class="generate-btn">Generate OTP</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT: register box -->
+    <aside class="login-right">
+      <div class="register-title">Register Now</div>
+
+      <ul class="register-list">
+        <li><i class="fa fa-check" style="color: green;"></i> View/Add Your Donations</li>
+        <li><i class="fa fa-check" style="color: green;"></i> Update Your Profile</li>
+        <li><i class="fa fa-check" style="color: green;"></i> Manage Your Account</li>
+      </ul>
+
+      <button class="register-btn">
+    <a href="DonorSignUp.html">Register Now</a>
+      </button>
+    </aside>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Organ Donation</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Services</h4>
+        <p>Want To Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>About Blood Donation</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Other Links</h4>
+        <p>Blood Bank Login</p>
+        <p>Add your Blood Bank</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Contact Info</h4>
+        <p><img src="map.jpg" alt="map" width=30>8-2-686/Dr/9,Banjara Hills,Hyderabad,Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingorgans@gmail.com</p>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <span>© 2008-2025 Organs booking service. All Rights Reserved</span>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+</body>
+</html>

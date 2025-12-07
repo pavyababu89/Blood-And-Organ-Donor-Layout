@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+.logo img{
+    width:50px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #b90505;
+    padding: 15px 40px;
+    color: white;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+ .right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-input {
+    width: 280px;             /* make search bar longer */
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.profile-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+}
+.container {
+    width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 24px;
+    padding-bottom: 40px;
+}
+
+/* title */
+.page-title {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    color: #111;
+}
+
+/* controls (search, buttons) */
+.controls {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.searchbox {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid #cfcfcf;
+    padding-left: 12px;
+    padding-right: 12px;
+    background: #f6f6f6;
+    height: 42px;
+    width: 470px;
+}
+
+.searchbox input {
+    border: 0;
+    outline: 0;
+    background: transparent;
+    width: 100%;
+    font-size: 14px;
+    color: #333;
+}
+
+.btn-find {
+    background: #b40000;
+    color: #fff;
+    border: 0;
+    padding-left: 26px;
+    padding-right: 26px;
+    height: 42px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+/* small control buttons */
+.filter-btn {
+    border: 1px solid #d0d0d0;
+    background: #fff;
+    height: 36px;
+    padding-left: 14px;
+    padding-right: 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.view-toggle {
+    border: 1px solid #d0d0d0;
+    background: #fff;
+    height: 36px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* white card with shadow that holds summary + results */
+.card-wrap {
+    background: #fff;
+    border: 1px solid #d6d6d6;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.06);
+    display: flex;
+    margin-top: 8px;
+}
+
+/* left summary panel */
+.summary {
+    width: 260px;
+    background: #f2f2f2;
+    padding: 22px;
+    border-right: 1px solid #e4e4e4;
+}
+
+.summary h4 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.summary .box {
+    background: #fff;
+    border: 1px solid #dcdcdc;
+    padding: 14px;
+}
+
+.summary .list {
+    margin-top: 12px;
+    color: #666;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+/* right results area */
+.results {
+    flex: 1;
+    padding: 20px;
+    position: relative;
+}
+
+.sort-box {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    border: 1px solid #d6d6d6;
+    background: #fff;
+    padding: 8px 14px;
+    font-size: 13px;
+}
+
+/* entry card inside results */
+.entry {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+    background: #f2f2f2;
+    padding: 18px;
+    margin-bottom: 18px;
+    border: 1px solid #e0e0e0;
+}
+
+.map-thumb {
+    width: 200px;
+    min-width: 190px;
+    height: 150px;
+    background-image: url('image1.png');
+    background-size: cover;
+    background-position: center;
+    border-radius: 2px;
+}
+
+.entry-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+/* entry text */
+.entry h5 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.entry p {
+    font-size: 13px;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* labels line */
+.labels {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.label-blood {
+    background: #bf1a1a;
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.label-organ {
+    background: #dca043;
+    color: #2b2b2b;
+    padding: 6px 12px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* next date + login row */
+.row {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.row select {
+    height: 30px;
+    padding-left: 8px;
+    padding-right: 8px;
+    border: 1px solid #bfbfbf;
+    font-size: 13px;
+    background: #fff;
+}
+
+.btn-login {
+    background: #b40000;
+    color: #fff;
+    border: 0;
+    height: 30px;
+    padding-left: 12px;
+    padding-right: 12px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* contact details section */
+.contact-section {
+    width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 26px;
+    padding-top: 26px;
+    padding-bottom: 80px;
+}
+
+.contact-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.contact-hr {
+    width: 100%;
+    height: 1px;
+    background: #dcdcdc;
+    margin-bottom: 18px;
+}
+
+.contact-body {
+    font-size: 13px;
+    color: #222;
+    line-height: 1.8;
+    max-width: 760px;
+}
+
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #b90505;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box h4 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 6px;
+}
+.footer-bottom {
+    background: #b00000;
+    color: #fff;
+    padding: 12px 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    font-size: 14px;
+}
+
+.social-icons i {
+    margin-left: 18px;
+    font-size: 18px;
+    cursor: pointer;
+}
+@media (max-width: 900px) {
+  .container{ width: auto; padding: 20px; }
+  .card-wrap { flex-direction: column; }
+  .summary { width: 100%; border-right: none; }
+  .results { width: 100%; }
+  footer { flex-direction: column; gap: 16px; text-align:center; }
+  .footer-bottom { padding: 12px; flex-direction: column; gap: 8px; }
+}
+</style>
+</head>
+<body>
+<!-- Header -->
+    <header>
+    <div class="logo">
+    <img src="heart.webp" alt="Logo">
+</div>
+    <nav>
+        <a href="HomePge.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="LookingForBlood.html">Looking For Blood</a>
+        <a href="OrganDonation.html">Organ Donation</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+    <!-- <input type="text" placeholder="Search"> -->
+     <div class="right-section">
+        <input type="text" placeholder="Search" class="search-input">
+        <a href="UserLogin.html">
+        <i class="fa-solid fa-user profile-icon"></i></a>
+    </div>
+</header>
+<main class="container" role="main">
+
+  <div class="page-title">Locations</div>
+
+  <div class="controls" role="region" aria-label="search controls">
+    <div class="searchbox" aria-hidden="false">
+      <i class="fa-solid fa-map-pin" style="color:#777;"></i>
+      <input type="text" value="New Zealand, Wellington Region, 87" />
+      <i class="fa-solid fa-user" style="color:#777;"></i>
+    </div>
+    <button class="btn-find">Find</button>
+
+    <button class="filter-btn">
+      <i class="fa-solid fa-filter"></i>
+      <span style="font-size:13px;color:#333;"> Show Filters</span>
+    </button>
+
+    <div style="flex:1"></div>
+
+    <div class="view-toggle">
+      <span style="font-size:13px;color:#333;">List</span>
+      <i class="fa-solid fa-table-cells" style="color:#777;margin-left:8px;"></i>
+      <button style="margin-left:10px;background:#b40000;color:#fff;border:0;padding:6px 10px;height:30px;cursor:pointer;border-radius:3px;">
+        <i class="fa-solid fa-map-pin"></i>
+        <span style="margin-left:6px;">Map</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="card-wrap" role="region" aria-label="results card">
+    <aside class="summary">
+      <h4>Summery</h4>
+      <div class="box" aria-hidden="true">
+        <div style="font-weight:700;margin-bottom:10px;">Appointment</div>
+        <div class="list">
+          <div>
+            <i class="fa-solid fa-location-dot" style="color:#111;margin-right:8px;"></i>
+            <strong>Location</strong>
+          </div>
+          <div>
+            <i class="fa-regular fa-calendar" style="color:#9a9a9a;margin-right:10px;"></i>
+            Date &amp; Time
+          </div>
+          <div>
+            <i class="fa-solid fa-arrow-right" style="color:#c0c0c0;margin-right:10px;"></i>
+            Review your booking
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <section class="results">
+      <div class="sort-box">Shortest Distance</div>
+
+      <!-- Entry 1 -->
+      <article class="entry" role="article" aria-label="WEL Mobile - Chennai">
+        <div class="map-thumb" aria-hidden="true"></div>
+
+        <div class="entry-body">
+          <h5>WEL Mobile - Chennai</h5>
+          <p>Queen Street Chapel, 541 Queen Street, Levin, Chennai</p>
+
+          <div class="labels">
+            <div class="label-blood">Blood</div>
+            <div class="label-organ">Organ</div>
+          </div>
+
+          <div style="font-size:13px;color:#444;margin-bottom:8px;">Next Available Dates</div>
+
+          <div class="row">
+            <select>
+              <option>Wed, 25 May</option>
+            </select>
+            <a href="UserLogin.html">
+            <button class="btn-login">Login</button></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Entry 2 -->
+      <article class="entry" role="article" aria-label="WEL Mobile - Delhi">
+        <div class="map-thumb" aria-hidden="true"></div>
+
+        <div class="entry-body">
+          <h5>WEL Mobile - Delhi</h5>
+          <p>Queen Street Chapel, 541 Queen Street, Levin, Delhi</p>
+
+          <div class="labels">
+            <div class="label-blood">Blood</div>
+            <div class="label-organ">Organ</div>
+          </div>
+
+          <div style="font-size:13px;color:#444;margin-bottom:8px;">Next Available Dates</div>
+
+          <div class="row">
+            <select>
+              <option>Sat, 29 May</option>
+            </select>
+            <a href="UserLogin.html">
+            <button class="btn-login">Login</button></a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </div>
+</main>
+
+<!-- Contact details -->
+<section class="contact-section" aria-label="contact details">
+  <div class="contact-title">Contact Details</div>
+  <div class="contact-hr"></div>
+
+  <div class="contact-body">
+    <p>
+      Center For Development of Advanced Computing<br />
+      C-56/1, Anusandhan Bhawan , Sector-62, Noida, Uttar Pardesh-201307<br />
+      9560816031<br />
+      eraktkosh[at]cdac[dot]in
+    </p>
+
+    <p style="margin-top:18px;">
+      <strong>For Administrative queries</strong><br />
+      Blood Cell, National Health Mission<br />
+      Ministry of Health &amp; Family Welfare, New Delhi-110011
+    </p>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Organ Donation</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Services</h4>
+        <p>Want To Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>About Blood Donation</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Other Links</h4>
+        <p>Blood Bank Login</p>
+        <p>Add your Blood Bank</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Contact Info</h4>
+        <p><img src="map.jpg" alt="map" width=30>8-2-686/Dr/9,Banjara Hills,Hyderabad,Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingorgans@gmail.com</p>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <span>© 2008-2025 Organs booking service. All Rights Reserved</span>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+</body>
+</html>

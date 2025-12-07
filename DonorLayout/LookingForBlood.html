@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Looking For Blood Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #fff;
+    color: #333;
+}
+.logo img{
+    width:50px;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #b90505;
+    padding: 15px 40px;
+    color: white;
+}
+
+header nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+ .right-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-input {
+    width: 280px;             /* make search bar longer */
+    padding: 10px 15px;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-right: 80px;
+}
+
+.profile-icon {
+    font-size: 28px;
+    color: white;
+    cursor: pointer;
+    margin-right: 40px;
+}
+.hero-header {
+    position: relative;
+    width: 100%;
+    height: 350px; /* adjust if needed */
+    overflow: hidden;
+}
+
+/* Background image stretched */
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* makes image stretch perfectly */
+    display: block;
+}
+
+/* Text on left over image */
+.hero-text {
+    position: absolute;
+    top: 20%;
+    left: 60px; 
+    /* transform: translateY(-50%); */
+    color: red
+}
+
+.hero-text h1 {
+    font-size: 35px;
+    margin: 0 0 20px;
+}
+
+.eligibility-btn {
+    background: red;
+    color: white;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    background: #ffe4e4;
+    padding: 30px;
+    text-align: center;
+    font-size: 18px;
+}
+.hero h3{
+    font-weight: 700;
+    color:#b90505;
+    line-height: 1.5;
+}
+
+/* MAIN INFO SECTION */
+.info-section {
+    display: flex;
+    align-items: stretch;       /* Image & boxes same height */
+    justify-content: flex-start;
+    gap: 80px;                  /* More space between image and boxes */
+    padding: 40px 60px;
+    background-color: #ffe4e4;
+}
+
+/* FULL HEIGHT IMAGE + FULL COVER */
+.donate-img {
+    width: 650px;               /* Make image wider */
+    height: 550px;              /* Full height match */
+    object-fit: cover;          /* Fills area perfectly */
+    flex-shrink: 0;
+}
+
+/* Move boxes more to the right */
+.info-boxes {
+    display: grid;
+    grid-template-columns: repeat(2, 250px);
+    gap: 50px;
+    margin-left: 40px;        /* extra right shift */
+}
+
+.box {
+    background: white;
+    padding: 25px;
+    height: 250px;
+    text-align: left;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+}
+.box h3{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* COMPATIBILITY SECTION */
+.compatibility-section {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+}
+
+/* LEFT IMAGE */
+.chart-box {
+    width: 50%;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.compatibility-img {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+}
+
+/* RIGHT RED BOX */
+.info-right {
+    width: 50%;
+    background: #b81414;          /* Exact red color */
+    color: white;
+    padding: 60px;
+    font-size: 20px;
+    line-height: 1.8;
+    font-family: sans-serif;
+}
+
+.info-right h2 {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.blood-info-section {
+    background-color: #ffecec; /* light pink background like your screenshot */
+    padding: 60px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+/* Content container */
+.blood-info-section .container {
+    max-width: 900px;
+    text-align: center;
+    color: #000;
+}
+
+/* Heading */
+.blood-info-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Bold text in paragraph */
+.blood-info-section p {
+    font-weight: 400;
+    font-size: 20px;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-around;
+    background: #b90505;
+    color: white;
+    padding: 30px 0;
+}
+
+.footer-box h4 {
+    margin-bottom: 10px;
+}
+
+.footer-box p {
+    margin-bottom: 6px;
+}
+
+.footer-bottom {
+    background: #b00000;
+    color: #fff;
+    padding: 12px 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.5);
+    font-size: 14px;
+}
+
+.social-icons i {
+    margin-left: 18px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.popup {
+    width: 600px;                 /* wider */
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 0;             /* no rounded corners */
+    position: fixed;
+    top: 0;                       /* covers search bar area */
+    right: 0;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+    display: none;
+    z-index: 9999;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Title */
+.popup h3 {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Age Buttons Row */
+.age-buttons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.age-buttons button {
+    padding: 12px 20px;
+    border: 1px solid #aaa;
+    background: #fff;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.age-buttons .active {
+    background: #c40202;
+    color: white;
+    border: none;
+}
+
+/* Description Text */
+.popup p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Close Button */
+.close-btn {
+    background: #333;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+</style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+    <div class="logo">
+    <img src="heart.webp" alt="Logo">
+</div>
+    <nav>
+        <a href="HomePage.html">Home</a>
+        <a href="AboutUs.html">About Us</a>
+        <a href="LookingForBlood.html">Looking For Blood</a>
+        <a href="OrganDonation.html">Organ Donation</a>
+        <a href="ContactUs.html">Contact Us</a>
+    </nav>
+    <!-- <input type="text" placeholder="Search"> -->
+     <div class="right-section">
+        <input type="text" placeholder="Search" class="search-input">
+        <a href="UserLogin.html">
+        <a href="UserLogin.html">
+        <i class="fa-solid fa-user profile-icon"></i></a>
+    </div>
+</header>
+
+<section class="hero-header">
+    <img src="blood bg3.jpg" class="hero-bg" alt="Blood Header Image">
+
+    <div class="hero-text">
+        <h1>ALL<br>ABOUT<br> BLOOD</h1>
+        <!-- <button class="eligibility-btn">Am I Eligible?</button> -->
+         <button id="openPopup" class="eligibility-btn">Am I Eligible?</button>
+    </div>
+</section>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h3>
+            The Need For Blood Is Constant, And Because There's No Substitute For Blood, New<br>
+            Zealand Relies On The Generosity Of Everyday Heroes Like You To Make Sure<br>
+            There's Enough Available For Those Who Need It.
+        <h3>
+    </section>
+
+    <!-- MAIN IMAGE + INFO BOXES -->
+    <section class="info-section">
+        <img src="Bloodgiver.jpg" class="donate-img" alt="Blood Donor">
+
+        <div class="info-boxes">
+
+            <div class="box">
+                <h3>Red Blood Cells</h3>
+                <p>Red Blood Cells Carry<br>Oxygen Through The Body.</p><br>
+                <p>Red blood Cells Must Be<br> Transfused Within 35 Days.</p>
+            </div>
+
+            <div class="box">
+                <h3>White Blood Cells</h3>
+                <p>White Blood Cells Help<br> Defend The Body From<br> Disease And Foreign<br> Matter</p><br>
+                <p>White Blood Cells Last For 24<br> Hours.</p>
+            </div>
+
+            <div class="box">
+                <h3>Platelets</h3>
+                <p>Platelets Have Unique<br>Blood Clotting Properties.</p><br>
+                <p>Platelets Must Be <br>Transfused Within 7 Days.</p>
+            </div>
+
+            <div class="box">
+                <h3>Plasma</h3>
+                <p>Plasma Make Up Over Half<br> The Volume Of Blood And Is <br>Packed Full Of Proteins
+                and<br> Antibodies.<br>Plasma Can Be Frozen For<br> Upto 2 Years Or Made Into<br> 11 Lifesaving Products.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LEFT: COMPATIBILITY CHART -->
+     <section class="compatibility-section">
+    <div class="chart-box">
+        <img src="chart.png" class="compatibility-img" alt="Blood Compatibility Chart">
+    </div>
+
+    <!-- RIGHT: INFORMATION BOX -->
+    <div class="info-right">
+        <h2>Why Your Blood Group Is Important</h2>
+
+        <p>Did You Know We Have Two Main Blood Group Systems Which Help Decide
+        Who Gets Your Blood? The ABO System And The Rh(D) Type.</p>
+
+        <p>The Combination Of These Two Systems Give Us The Eight Commonly-Known
+        Blood Types: A+, A-, B+, B-, O+, O-, AB+, AB-.</p>
+
+        <p>Knowing The Right Blood Type To Give A Patient Can Prevent
+        Complications Following A Blood Transfusion For Doctors And Surgeons.</p>
+
+        <p>Do You Know What Blood Type You Are? Check Out The Givers/Receivers
+        Chart To See Who You're Compatible With.</p>
+    </div>
+
+</section>
+<!-- Whats My Type -->
+<section class="blood-info-section">
+        <div class="container">
+            <h2>What's my type?</h2>
+            <p>
+                Your blood type is inherited from your biological parents, similar to how your hair and eye colour are determined. It all comes down to genetics!
+            </p>
+            <h2>ABO Blood Group System</h2><br>
+            <p>A and B genes, within the ABO system, are co-dominant, meaning that they will be expressed wherever the gene is present. However, the O gene will only be expressed in the absence of an A or B gene.
+            </p>
+            <h2>Rh(D) Blood Group System</h2></strong><br>
+            <p>The Rh(D) gene is also dominant and will be expressed if inherited from either parent. If you do not carry the Rh(D) gene you will be Rh(D) negative.
+            </p>
+        </div>
+    </section>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-box">
+        <h4>Quick Links</h4>
+        <p>Home</p>
+        <p>About</p>
+        <p>Looking For Blood</p>
+        <p>Organ Donation</p>
+        <p>Blood Bank Directory</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Services</h4>
+        <p>Want To Donate Blood</p>
+        <p>Blood Donation Camps</p>
+        <p>Donor Login</p>
+        <p>About Blood Donation</p>
+        <p>Register VBD Camp</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Other Links</h4>
+        <p>Blood Bank Login</p>
+        <p>Add your Blood Bank</p>
+    </div>
+
+    <div class="footer-box">
+        <h4>Contact Info</h4>
+        <p><img src="map.jpg" alt="map" width=30>8-2-686/Dr/9,Banjara Hills,Hyderabad,Telangana 500034</p>
+        <p>📞 +91-869-011-0011</p>
+        <p>✉️ bookingorgans@gmail.com</p>
+    </div>
+</footer>
+
+<div class="footer-bottom">
+    <span>© 2008-2025 Organs booking service. All Rights Reserved</span>
+
+    <div class="social-icons">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-x-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+    </div>
+</div>
+<div id="popupBox" class="popup">
+    <h3>How Old Are You?</h3>
+
+    <div class="age-buttons">
+        <button>Under 16</button>
+        <button>16-24 Years</button>
+        <button class="active">24-70 Years</button>
+        <button>Over 71 Years</button>
+    </div>
+
+    <p>
+        To Donate Plasma You Must Weigh 50 Kg Or More And Be 150 Cm Or Taller.
+        To Check If You Can Donate Blood Click The Button Below.
+    </p>
+
+    <button id="closePopup" class="close-btn">Close</button>
+</div>
+
+<script>
+    const popup = document.getElementById("popupBox");
+    const openBtn = document.getElementById("openPopup");
+    const closeBtn = document.getElementById("closePopup");
+
+    openBtn.onclick = () => popup.style.display = "block";
+    closeBtn.onclick = () => popup.style.display = "none";
+</script>
+</body>
+</html>
